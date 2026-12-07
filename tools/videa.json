@@ -149,6 +149,24 @@
     },
     {
       "kat": "aftermovies",
+      "id": "vanocni-koncerty-2026-pozvanka",
+      "cs": "Vánoční koncerty 2026 — pozvánka",
+      "en": "Christmas concerts 2026 — invitation",
+      "rok": 2026,
+      "zdroj": "/Users/misak/Downloads/KONCERTY PROMO LENKA_GRAF.mp4",
+      "svisle": true
+    },
+    {
+      "kat": "aftermovies",
+      "id": "vyber-sat-vanoce-2026",
+      "cs": "Výběr šatů na Vánoční koncerty",
+      "en": "Choosing gowns for the Christmas concerts",
+      "rok": 2026,
+      "zdroj": "/Users/misak/Downloads/lenka _graf_aftermovie_saty_zvuk.mp4",
+      "svisle": true
+    },
+    {
+      "kat": "aftermovies",
       "id": "kviff-2026",
       "cs": "KVIFF 2026",
       "en": "Karlovy Vary IFF 2026",
